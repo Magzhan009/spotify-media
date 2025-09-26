@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: black;
+      color: white;
+    }
+    .top {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+    .top img {
+      width: 120px;
+    }
+    .spotify {
+      display: flex;
+      align-items: center;
+    }
+    .search {
+      padding-left: 40px;
+      padding: 10px;
+      padding-right: 200px;
+      margin-left: 20px;
+      border: none;
+      border-radius: 30px;
+      background-color: rgb(99, 99, 99);
+      color: white;
+    }
+    .prem span:hover {
+      opacity: 0.7;
+    }
+    .left {
+      padding-left: 20px;
+      background-color: rgb(40, 38, 38);
+      width: 310px;
+      height: 700px;
+      border-radius: 10px;
+      padding-right: 10px;
+      position: fixed;
+    }
+    .media {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .media p {
+      padding-right: 10px;
+    }
+    .media p:hover {
+      background-color: black;
+      padding: 5px;
+      border-radius: 40%;
+    }
+    .playlist {
+      background-color: rgb(94, 94, 94);
+      padding-left: 5px;
+      height: 130px;
+      padding-top: 10px;
+      border-radius: 10px;
+    }
+    .playlist button {
+      border: none;
+      padding: 6px;
+      border-radius: 18px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: white;
+    }
+    .subscribe {
+      background-color: rgb(94, 94, 94);
+      padding-left: 5px;
+      height: 130px;
+      padding-top: 10px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+    .subscribe button {
+      border: none;
+      padding: 6px;
+      border-radius: 18px;
+      cursor: pointer;
+    }
+    .kz {
+      margin-top: 100px;
+      padding: 10px;
+      background-color: rgb(40, 38, 38);
+      color: white;
+      border-radius: 20px;
+    }
+    .right {
+      width: 1150px;
+      margin-left: 350px;
+    }
+    .tracks {
+      display: flex;
+      gap: 10px;
+    }
+    .tracks img {
+      width: 220px;
+    }
+    .box:hover {
+      opacity: 0.5;
+    }
+    .peoples {
+      display: flex;
+      gap: 10px;
+    }
+    .peoples img {
+      width: 220px;
+    }
+    @media (max-width: 1200px) {
+      .right {
+        width: calc(100% - 220px);
+        margin-left: 220px;
+      }
+      .left {
+        width: 220px;
+        min-width: 150px;
+      }
+      .tracks img,
+      .peoples img {
+        width: 160px;
+      }
+    }
+    @media (max-width: 600px) {
+      .top img {
+        width: 60px;
+      }
+      .search {
+        padding-right: 40px;
+        min-width: 80px;
+        font-size: 14px;
+      }
+      .tracks img,
+      .peoples img {
+        width: 80px;
+      }
+      h1 {
+        font-size: 1.2em;
+      }
+      .box h5,
+      .box span {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+  <body>
+    <div class="top">
+      <div class="spotify">
+        <img src="logo.png" />
+        <input class="search" type="text" placeholder="Search..." />
+      </div>
+      <div class="prem">
+        <span>Premium</span>
+        <span>Reference</span>
+        <span>Download</span>
+      </div>
+    </div>
+    <div class="left">
+      <div class="media">
+        <h3>My media library</h3>
+        <p>+</p>
+      </div>
+      <div class="playlist">
+        <h3>Create your first playlist</h3>
+        <p>Its not difficult at all!</p>
+        <button>Create a playlist</button>
+      </div>
+      <div class="subscribe">
+        <h3>Subscribe to interesting podcasts</h3>
+        <p>You will learn about new releases.</p>
+        <button>Review</button>
+      </div>
+      <button class="kz">KAZAKHSTAN</button>
+    </div>
+    <div class="right">
+      <h1>Popular tracks</h1>
+      <div class="tracks">
+        <div class="box">
+          <img src="Снимок экрана 2025-09-23 в 19.56.09.png" />
+          <h5>Ketpe</h5>
+          <span>dasdinlove</span>
+        </div>
+        <div class="box">
+          <img src="Снимок экрана 2025-09-23 в 19.56.18.png" />
+          <h5>IYA IYA</h5>
+          <span>Ninety One</span>
+        </div>
+        <div class="box">
+          <img src="Снимок экрана 2025-09-23 в 19.56.28.png" />
+          <h5>911</h5>
+          <span>PRINCE</span>
+        </div>
+        <div class="box">
+          <img src="Снимок экрана 2025-09-23 в 19.56.42.png" />
+          <h5>Montagem Rugada</h5>
+          <span>cape</span>
+        </div>
+        <div class="box">
+          <img src="Снимок экрана 2025-09-23 в 19.56.52.png" />
+          <h5>Algabas</h5>
+          <span>De Lacure</span>
+        </div>
+      </div>
+      <div class="performers">
+        <h1>Popular performers</h1>
+        <div class="peoples">
+          <div class="box">
+            <img src="Снимок экрана 2025-09-23 в 19.57.45.png" />
+            <h5>Jah Chalib</h5>
+            <span>Executor</span>
+          </div>
+          <div class="box">
+            <img src="Снимок экрана 2025-09-23 в 19.57.56.png" />
+            <h5>Bakr</h5>
+            <span>Executor</span>
+          </div>
+          <div class="box">
+            <img src="Снимок экрана 2025-09-23 в 19.58.08.png" />
+            <h5>Bilie Elish</h5>
+            <span>Executer</span>
+          </div>
+          <div class="box">
+            <img src="Снимок экрана 2025-09-23 в 19.58.21.png" />
+            <h5>Prince</h5>
+            <span>Executer</span>
+          </div>
+          <div class="box">
+            <img src="Снимок экрана 2025-09-23 в 21.05.33.png" />
+            <h5>Kazybek Kuraiysh</h5>
+            <span>Executer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
